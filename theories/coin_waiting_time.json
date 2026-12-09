@@ -1,0 +1,7 @@
+{
+  "baseline": null,
+  "induced": "\nFor a target pattern s of length n in fair\ncoin tosses:\n\n1. Find the longest proper prefix of s that\n   is also a suffix. Let its length be m.\n2. If no such overlap exists, E(s) = 2**n.\n3. Otherwise, E(s) = 2**n + 2**m.\n",
+  "oracle_formula": "\nThe expected waiting time for a binary pattern s\nin independent fair coin tosses is:\n\nE(s) = sum(2**k for k in range(1, len(s)+1)\n           if s[:k] == s[-k:])\n\nIn other words, sum 2^k for every length k\nwhere the prefix equals the suffix, including\nthe entire pattern.\n",
+  "oracle_prose": "\nGiven a target pattern s:\n\n1. Count the number of characters in s. Call it n.\n2. Initialise total = 0.\n3. For each integer k from 1 through n:\n   a. Extract the first k characters.\n   b. Extract the last k characters.\n   c. If they are identical, add 2**k to total.\n4. Return total.\n\nThe entire pattern always contributes 2**n.\n",
+  "oracle_python": "\nThe expected waiting time is computed by\nthe following algorithm:\n\ndef expected_waiting_time(s):\n    return sum(\n        2**k\n        for k in range(1, len(s) + 1)\n        if s[:k] == s[-k:]\n    )\n\nApply this algorithm to the target pattern.\n"
+}

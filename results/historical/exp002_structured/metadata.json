@@ -1,0 +1,13 @@
+{
+  "source_notebook": "reproduce_paper_results.ipynb",
+  "model_revision": null,
+  "generation_seed": null,
+  "package_versions": null,
+  "original_result_files": {
+    "baseline": "exp002_json_baseline",
+    "induced": "exp002_json_induced",
+    "oracle_formula": "exp002_json_oracle_formula",
+    "oracle_prose": "exp002_json_oracle_prose",
+    "oracle_python": "exp002_json_oracle_python"
+  }
+}

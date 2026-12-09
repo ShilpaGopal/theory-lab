@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated experiment runs
+/results/raw/*
+!/results/raw/.gitkeep

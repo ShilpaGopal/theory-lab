@@ -1,0 +1,122 @@
+[
+  {
+    "pattern": "H",
+    "answer": 2
+  },
+  {
+    "pattern": "T",
+    "answer": 2
+  },
+  {
+    "pattern": "HH",
+    "answer": 6
+  },
+  {
+    "pattern": "HT",
+    "answer": 4
+  },
+  {
+    "pattern": "TH",
+    "answer": 4
+  },
+  {
+    "pattern": "TT",
+    "answer": 6
+  },
+  {
+    "pattern": "HHH",
+    "answer": 14
+  },
+  {
+    "pattern": "HHT",
+    "answer": 8
+  },
+  {
+    "pattern": "HTH",
+    "answer": 10
+  },
+  {
+    "pattern": "HTT",
+    "answer": 8
+  },
+  {
+    "pattern": "THH",
+    "answer": 8
+  },
+  {
+    "pattern": "THT",
+    "answer": 10
+  },
+  {
+    "pattern": "TTH",
+    "answer": 8
+  },
+  {
+    "pattern": "TTT",
+    "answer": 14
+  },
+  {
+    "pattern": "HHHH",
+    "answer": 30
+  },
+  {
+    "pattern": "HHHT",
+    "answer": 16
+  },
+  {
+    "pattern": "HHTH",
+    "answer": 18
+  },
+  {
+    "pattern": "HHTT",
+    "answer": 16
+  },
+  {
+    "pattern": "HTHH",
+    "answer": 18
+  },
+  {
+    "pattern": "HTHT",
+    "answer": 20
+  },
+  {
+    "pattern": "HTTH",
+    "answer": 18
+  },
+  {
+    "pattern": "HTTT",
+    "answer": 16
+  },
+  {
+    "pattern": "THHH",
+    "answer": 16
+  },
+  {
+    "pattern": "THHT",
+    "answer": 18
+  },
+  {
+    "pattern": "THTH",
+    "answer": 20
+  },
+  {
+    "pattern": "THTT",
+    "answer": 18
+  },
+  {
+    "pattern": "TTHH",
+    "answer": 16
+  },
+  {
+    "pattern": "TTHT",
+    "answer": 18
+  },
+  {
+    "pattern": "TTTH",
+    "answer": 16
+  },
+  {
+    "pattern": "TTTT",
+    "answer": 30
+  }
+]

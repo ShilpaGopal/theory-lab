@@ -1,0 +1,13 @@
+{
+  "source_notebook": "original_example.ipynb",
+  "model_revision": null,
+  "generation_seed": null,
+  "package_versions": null,
+  "original_result_files": {
+    "baseline": "baseline",
+    "induced": "induced",
+    "oracle_formula": "oracle",
+    "oracle_prose": "results_oracle_v2",
+    "oracle_python": "results_oracle_v3"
+  }
+}

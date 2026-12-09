@@ -1,0 +1,42 @@
+[
+  {
+    "pattern": "H",
+    "answer": 2
+  },
+  {
+    "pattern": "HH",
+    "answer": 6
+  },
+  {
+    "pattern": "HT",
+    "answer": 4
+  },
+  {
+    "pattern": "HHH",
+    "answer": 14
+  },
+  {
+    "pattern": "HHT",
+    "answer": 8
+  },
+  {
+    "pattern": "HTH",
+    "answer": 10
+  },
+  {
+    "pattern": "HHHH",
+    "answer": 30
+  },
+  {
+    "pattern": "HHHT",
+    "answer": 16
+  },
+  {
+    "pattern": "HTHT",
+    "answer": 20
+  },
+  {
+    "pattern": "HTTH",
+    "answer": 18
+  }
+]
